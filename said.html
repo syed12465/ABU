@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Shop - Text Only</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; padding: 0;
+      background: #f8f8f8;
+    }
+    header {
+      background: darkgreen;
+      color: white;
+      padding: 15px;
+      text-align: center;
+      font-size: 24px;
+      position: sticky;
+      top: 0;
+    }
+    .cart {
+      float: right;
+      font-size: 16px;
+      background: white;
+      color: darkgreen;
+      padding: 6px 12px;
+      border-radius: 20px;
+    }
+    .category {
+      margin: 20px;
+      background: white;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .category h2 {
+      background: lightgreen;
+      padding: 10px;
+      border-radius: 6px;
+      margin-top: 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 8px;
+      text-align: left;
+    }
+    th {
+      background: #e0f2e9;
+    }
+    .btn {
+      background: darkgreen;
+      color: white;
+      border: none;
+      padding: 5px 10px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .btn:hover {
+      background: green;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    🛍 My Smart Shop
+    <span class="cart">Cart: <span id="cartCount">0</span></span>
+  </header>
+
+  <!-- Fruits -->
+  <div class="category">
+    <h2>🍎 Fruits</h2>
+    <table>
+      <tr><th>Item</th><th>Price</th><th>Action</th></tr>
+      <tr><td>Apple</td><td>₹120 / Kg</td><td><button class="btn" onclick="addToCart()">Add</button></td></tr>
+      <tr><td>Orange</td><td>₹90 / Kg</td><td><button class="btn" onclick="addToCart()">Add</button></td></tr>
+      <tr><td>Banana</td><td>₹60 / Dozen</td><td><button class="btn" onclick="addToCart()">Add</button></td></tr>
+      <tr><td>Grapes</td><td>₹100 / Kg</td><td><button class="btn" onclick="addToCart()">Add</button></td></tr>
+      <tr><td>Papaya</td><td>₹70 / Kg</td><td><button class="btn" onclick="addToCart()">Add</button></td></tr>
+    </table>
+  </div>
+
+  <!-- Vegetables -->
+  <div class="category">
+    <h2>🥕 Vegetables</h2>
+    <table>
+      <tr><th>Item</th><th>Price</th><th>Action</th></tr>
+      <tr><td>Tomato</td><td>₹40 / Kg</td><td><button class="btn" onclick="addToCart()">Add</button></td></tr>
+      <tr><td>Potato</td><td>₹30 / Kg</td><td><button class="btn" onclick="addToCart()">Add</button></td></tr>
+      <tr><td>Onion</td><td>₹45 / Kg</td><td><button class="btn" onclick="addToCart()">Add</button></td></tr>
+      <tr><td>Carrot</td><td>₹50 / Kg</td><td><button class="btn" onclick="addToCart()">Add</button></td></tr>
+      <tr><td>Cucumber</td><td>₹35 / Kg</td><td><button class="btn" onclick="addToCart()">Add</button></td></tr>
+      <tr><td>Green Chilli</td><td>₹80 / Kg</td><td><button class="btn" onclick="addToCart()">Add</button></td></tr>
+    </table>
+  </div>
+
+  <!-- Home Appliances -->
+  <div class="category">
+    <h2>⚡ Home Appliances</h2>
+    <table>
+      <tr><th>Item</th><th>Price</th><th>Action</th></tr>
+      <tr><td>Mixer Grinder</td><td>₹2,500</td><td><button class="btn" onclick="addToCart()">Add</button></td></tr>
+      <tr><td>Ceiling Fan</td><td>₹1,800</td><td><button class="btn" onclick="addToCart()">Add</button></td></tr>
+      <tr><td>Washing Machine</td><td>₹18,000</td><td><button class="btn" onclick="addToCart()">Add</button></td></tr>
+      <tr><td>Refrigerator</td><td>₹22,000</td><td><button class="btn" onclick="addToCart()">Add</button></td></tr>
+      <tr><td>Microwave Oven</td><td>₹8,500</td><td><button class="btn" onclick="addToCart()">Add</button></td></tr>
+      <tr><td>LED TV</td><td>₹35,000</td><td><button class="btn" onclick="addToCart()">Add</button></td></tr>
+    </table>
+  </div>
+
+  <script>
+    let cart = 0;
+    function addToCart() {
+      cart++;
+      document.getElementById("cartCount").textContent = cart;
+    }
+  </script>
+
+</body>
+</html>
